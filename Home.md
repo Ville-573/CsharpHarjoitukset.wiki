@@ -6,13 +6,13 @@ Työasema on toteutettu **VMWare**-virtuaalikoneen avulla. Siinä on seuraavat a
 |---|---|
 VMWare versio | 17.0
 
-|RAM | 4GB
+RAM | 4GB
 
-|Ytimet | 2
+Ytimet | 2
 
-|Levytila | 100 GB
+Levytila | 100 GB
 
-|Verkko | NAT
+Verkko | NAT
 
 
 
