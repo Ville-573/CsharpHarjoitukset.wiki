@@ -29,7 +29,7 @@ Drav.io Desktop | Kaavioiden piirto-ohjelma | `https://github.com/jgraph/drawio-
 Github Desktop | Työpöytäsovellus versionhallintaan | `https://desktop.github.com/`
 Visual Studio Code | Koodieditori | `https://code.visualstudio.com/`
 Git | Versionhallintaohjelma | `https://git-scm.com`
-Visual Studio Community edition | Microsoft kehitysympäristö C# ohjelmointiin | `https://visualstudio.microsoft.com/vs/community/`
+Visual Studio Community edition | Microsoft kehitysympäristö C#-ohjelmointiin | `https://visualstudio.microsoft.com/vs/community/
 
 
 
