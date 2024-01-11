@@ -14,7 +14,23 @@ Verkko | NAT
 
 Käyttöjärjestelmänä on Windows 10 pro 22H2. Asennusmedia löytyy Rasekon verkosta seuraavasta polusta:
 
-`\\10.66.0.162\image
+`\\10.66.0.162\image` Kirjautuminen tehdään käyttäjätunnuksella `fileread` ja salasanaa Q2werty.
+
+Virtuaalikoneen käyttäjäksi luodaan paikallinen käyttäjätunnus omalla nimellä, esim `VilleS`
+
+## Sovellukset
+
+Virtuaalikoneeseen asennetiin seuraavat sovellukset:
+
+| Sovellus | Käyttötarkoitus | Latausosoite |
+|---|---|---|
+ShareX | Kuvaruutukaappaus ja kuvien editointi | `https://getsharex.com/`
+Drav.io Desktop | Kaavioiden piirto-ohjelma | `https://github.com/jgraph/drawio-desktop`
+Github Desktop | Työpöytäsovellus versionhallintaan | `https://desktop.github.com/`
+Visual Studio Code | Koodieditori | `https://code.visualstudio.com/`
+Git | Versionhallintaohjelma | `https://git-scm.com`
+Visual Studio | 
+
 
 
 
